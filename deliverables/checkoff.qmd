@@ -41,4 +41,4 @@ The team produced a block diagram describing our RTL, which can be seen below.
 
 ### Code
 
-The source code for the final project can be found in the team's [Github repository](https://github.com/diego2317/E155-project)
+The source code for the final project can be found in the team's [Github repository](https://github.com/aabhassenapati/E155-project)
